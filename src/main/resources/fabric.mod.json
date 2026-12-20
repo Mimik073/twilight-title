@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "twilightsmp_title",
+  "version": "${version}",
+  "name": "Twilight SMP Title",
+  "description": "Shows the Twilight SMP logo at the top of the tab list.",
+  "authors": ["Twilight SMP"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["net.twilightsmp.title.TwilightTitle"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
